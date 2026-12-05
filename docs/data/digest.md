@@ -1,4 +1,4 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-04)
+# Melbourne Rental & Lease Transfer Digest (2026-12-05)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
