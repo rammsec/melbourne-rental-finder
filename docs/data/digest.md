@@ -1,10 +1,10 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-08)
+# Melbourne Rental & Lease Transfer Digest (2026-12-09)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `472` | **Strict Hawthorn Matches**: `138`
+- **Scanned Live Ads**: `490` | **Strict Hawthorn Matches**: `143`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
@@ -18,7 +18,6 @@
 | **90.0%** | $550.0/wk (Furn) | 2BHK | **Armadale** (Tram 16, ~14m) | ~620m to Armadale Station (~8 min walk) | Dec 12, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-armadale-3143-P2058495) |
 | **90.0%** | $600.0/wk (Furn) | 2BHK | **Camberwell** (Train / Tram 70, 75, ~6m) | ~500m to Camberwell Station (~6 min walk) | 2027-01-21 | [Open Property](https://www.barryplant.com.au/rental-properties/507-1101-toorak-road-camberwell-vic-3124-214095/) |
 | **89.0%** | $480.0/wk (Furn) | 2BHK | **Camberwell** (Train / Tram 70, 75, ~6m) | ~1010m to Camberwell Station (~13 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1345707620) |
-| **89.0%** | $585.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **East Melbourne** (Train / Tram 70, 75, ~8m) | ~160m to Jolimont Station (2 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1346031525) |
 | **88.0%** | $280.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Kew** (Tram 16 / Bus 609, ~8m) | ~830m to Glenferrie Station (via Tram 16) (~10 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1165574535972235/) |
 | **88.0%** | $300.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Cbd** (Train / Tram 70, 75, ~12m) | ~1040m to Flinders Street Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1102252729222399/) |
 | **88.0%** | $326.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Camberwell** (Train / Tram 70, 75, ~6m) | ~420m to Camberwell Station (~5 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1188215120403578/) |
@@ -30,6 +29,7 @@
 | **88.0%** | $435.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~580m to Richmond Station (~7 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1456234606676789/) |
 | **88.0%** | $450.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~1060m to Hawthorn Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1073527582363822/) |
 | **88.0%** | $476.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~920m to Richmond Station (~12 min walk) | Dec 12, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1681566596982430/) |
+| **88.0%** | $570.0/wk (Furn) | 2BHK | **Burwood** (Train / Tram 75, ~15m) | ~900m to Burwood Station (Direct Tram 75 at door) (~11 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1345869608) |
 
 ## 🤖 AI Evaluator Agent – Lifestyle & WFH Compatibility
 
