@@ -1,15 +1,16 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-10)
+# Melbourne Rental & Lease Transfer Digest (2026-12-12)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `514` | **Strict Hawthorn Matches**: `147`
+- **Scanned Live Ads**: `528` | **Strict Hawthorn Matches**: `149`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
 | Score | Rent | Type | Suburb & Direct Transit | Station Proximity | Move-In | Direct Link |
 | :---: | :---: | :---: | :--- | :--- | :---: | :---: |
+| **94.0%** | $550.0/wk (Furn) | 2BHK | **Melbourne CBD** (Train / Tram 70, 75, ~12m) | ~880m to Flinders Street Station (~11 min walk) | Jan 7, 2027 | [Open Property](https://flatmates.com.au/whole-property-melbourne-3000-P2064317) |
 | **92.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~770m to Richmond Station (~10 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1672632684569530/) |
 | **92.0%** | $550.0/wk (Furn) | 2BHK | **Docklands** (Train / Tram 70, 75, ~18m) | ~620m to Southern Cross Station (~8 min walk) | Dec 10, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-docklands-3008-P2063637) |
 | **92.0%** | $580.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~230m to Hawthorn / Glenferrie Station (~3 min walk) | Dec 15, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1793893038320622/) |
@@ -29,7 +30,6 @@
 | **88.0%** | $435.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~580m to Richmond Station (~7 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1456234606676789/) |
 | **88.0%** | $450.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~1060m to Hawthorn Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1073527582363822/) |
 | **88.0%** | $476.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~920m to Richmond Station (~12 min walk) | Dec 12, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1681566596982430/) |
-| **88.0%** | $570.0/wk (Furn) | 2BHK | **Burwood** (Train / Tram 75, ~15m) | ~900m to Burwood Station (Direct Tram 75 at door) (~11 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1345869608) |
 
 ## 🤖 AI Evaluator Agent – Lifestyle & WFH Compatibility
 
