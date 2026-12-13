@@ -1,19 +1,19 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-12)
+# Melbourne Rental & Lease Transfer Digest (2026-12-13)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `531` | **Strict Hawthorn Matches**: `152`
+- **Scanned Live Ads**: `534` | **Strict Hawthorn Matches**: `152`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
 | Score | Rent | Type | Suburb & Direct Transit | Station Proximity | Move-In | Direct Link |
 | :---: | :---: | :---: | :--- | :--- | :---: | :---: |
 | **92.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~770m to Richmond Station (~10 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1672632684569530/) |
-| **92.0%** | $550.0/wk (Furn) | 2BHK | **Melbourne CBD** (Train / Tram 70, 75, ~12m) | ~880m to Flinders Street Station (~11 min walk) | Jan 7, 2027 | [Open Property](https://flatmates.com.au/whole-property-melbourne-3000-P2064317) |
 | **92.0%** | $580.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~230m to Hawthorn / Glenferrie Station (~3 min walk) | Dec 15, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1793893038320622/) |
 | **91.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~860m to Richmond Station (~11 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/958935150377129/) |
+| **91.0%** | $550.0/wk (Furn) | 2BHK | **Melbourne CBD** (Train / Tram 70, 75, ~12m) | ~880m to Flinders Street Station (~11 min walk) | Jan 7, 2027 | [Open Property](https://flatmates.com.au/whole-property-melbourne-3000-P2064317) |
 | **90.0%** | $480.0/wk (Furn) | 2BHK | **Melbourne Cbd** (Train / Tram 70, 75, ~12m) | ~390m to Melbourne Central Station (~5 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1345693811) |
 | **90.0%** | $510.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn East** (Train / Tram 70, 75, ~4m) | ~280m to Hawthorn / Glenferrie Station (~4 min walk) | Dec 18, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1440978304679175/) |
 | **90.0%** | $550.0/wk (Furn) | 2BHK | **Armadale** (Tram 16, ~14m) | ~620m to Armadale Station (~8 min walk) | Dec 12, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-armadale-3143-P2058495) |
