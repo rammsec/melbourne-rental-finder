@@ -1,10 +1,10 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-13)
+# Melbourne Rental & Lease Transfer Digest (2026-12-15)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `534` | **Strict Hawthorn Matches**: `152`
+- **Scanned Live Ads**: `574` | **Strict Hawthorn Matches**: `161`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
@@ -15,6 +15,7 @@
 | **91.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~860m to Richmond Station (~11 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/958935150377129/) |
 | **91.0%** | $550.0/wk (Furn) | 2BHK | **Melbourne CBD** (Train / Tram 70, 75, ~12m) | ~880m to Flinders Street Station (~11 min walk) | Jan 7, 2027 | [Open Property](https://flatmates.com.au/whole-property-melbourne-3000-P2064317) |
 | **90.0%** | $480.0/wk (Furn) | 2BHK | **Melbourne Cbd** (Train / Tram 70, 75, ~12m) | ~390m to Melbourne Central Station (~5 min walk) | Dec 2026 | [Open Property](https://www.gumtree.com.au/web/listing/property-for-rent/1345693811) |
+| **90.0%** | $490.0/wk (Unfurn) | 2BHK | **Box Hill** (Train, ~15m) | ~710m to Box Hill Station (~9 min walk) | 2026-12-15 | [Open Property](https://www.barryplant.com.au/rental-properties/5-37-39-albion-road-box-hill-vic-3128-214315/) |
 | **90.0%** | $510.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn East** (Train / Tram 70, 75, ~4m) | ~280m to Hawthorn / Glenferrie Station (~4 min walk) | Dec 18, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1440978304679175/) |
 | **90.0%** | $550.0/wk (Furn) | 2BHK | **Armadale** (Tram 16, ~14m) | ~620m to Armadale Station (~8 min walk) | Dec 12, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-armadale-3143-P2058495) |
 | **90.0%** | $550.0/wk (Furn) | 2BHK | **Docklands** (Train / Tram 70, 75, ~18m) | ~620m to Southern Cross Station (~8 min walk) | Dec 10, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-docklands-3008-P2063637) |
@@ -29,7 +30,6 @@
 | **88.0%** | $415.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~1060m to Richmond Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/924882923924222/) |
 | **88.0%** | $435.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~580m to Richmond Station (~7 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1456234606676789/) |
 | **88.0%** | $450.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~1060m to Hawthorn Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1073527582363822/) |
-| **88.0%** | $476.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~920m to Richmond Station (~12 min walk) | Dec 12, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1681566596982430/) |
 
 ## 🤖 AI Evaluator Agent – Lifestyle & WFH Compatibility
 
@@ -39,8 +39,8 @@
 | AI Verdict | Lifestyle | Rent | Suburb | WFH & Second Room | Climate & Noise | Link |
 | :--- | :---: | :---: | :--- | :--- | :--- | :---: |
 | **🎯 Top AI Match** | **98/100** | $470.0/wk | **Bayswater** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.facebook.com/marketplace/item/1457455759669966/) |
-| **🎯 Top AI Match** | **98/100** | $465.0/wk | **Heathmont** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.raywhite.com/vic/heathmont/3628400) |
 | **🎯 Top AI Match** | **98/100** | $525.0/wk | **Lilydale** | Exceptional (Study/Office Highlighted) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345603137) |
+| **🎯 Top AI Match** | **98/100** | $465.0/wk | **Heathmont** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.raywhite.com/vic/heathmont/3628400) |
 | **🎯 Top AI Match** | **98/100** | $500.0/wk | **Croydon** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Quiet / Low Traffic | [Open Listing](https://www.raywhite.com/vic/croydon/3620221) |
 | **🎯 Top AI Match** | **98/100** | $545.0/wk | **Boronia** | Exceptional (Study/Office Highlighted) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345747581) |
 | **🎯 Top AI Match** | **98/100** | $560.0/wk | **Mitcham** | Exceptional (Study/Office Highlighted) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345821733) |
@@ -64,18 +64,7 @@
   - 📋 Inspect bedroom 2 dimensions to ensure comfortable desk/workstation fit alongside storage.
 - **Listing**: [View Property on Facebook Marketplace](https://www.facebook.com/marketplace/item/1457455759669966/)
 
-#### 2. 2/12 Daisy Street Heathmont Victoria 3135 – 🎯 Top AI Match (98/100)
-- **Rent**: `$465.0/wk` (Unfurnished) · **Commute**: Train to Hawthorn (~32 mins)
-- **Agent Appraisal**: *"High-confidence match: Excellent 2BR WFH layout, split-system a/c & heating, and fast direct commute to Hawthorn."*
-- **Key Lifestyle Fits**:
-  - ✅ Entire 2-bedroom property provides dedicated separation for work and rest
-  - ✅ Equipped with split-system reverse-cycle heating and cooling for year-round Melbourne comfort
-  - ✅ Private internal/Euro laundry facilities
-- **Inspection Advice**:
-  - 📋 Inspect bedroom 2 dimensions to ensure comfortable desk/workstation fit alongside storage.
-- **Listing**: [View Property on Ray White](https://www.raywhite.com/vic/heathmont/3628400)
-
-#### 3. Lilydale, VIC – 🎯 Top AI Match (98/100)
+#### 2. Lilydale, VIC – 🎯 Top AI Match (98/100)
 - **Rent**: `$525.0/wk` (Unfurnished) · **Commute**: Train to Hawthorn (~44 mins)
 - **Agent Appraisal**: *"High-confidence match: Excellent 2BR WFH layout, split-system a/c & heating, and fast direct commute to Hawthorn."*
 - **Key Lifestyle Fits**:
@@ -85,4 +74,15 @@
 - **Inspection Advice**:
   - 📋 Inspect bedroom 2 dimensions to ensure comfortable desk/workstation fit alongside storage.
 - **Listing**: [View Property on Gumtree Melbourne](https://www.gumtree.com.au/web/listing/property-for-rent/1345603137)
+
+#### 3. 2/12 Daisy Street Heathmont Victoria 3135 – 🎯 Top AI Match (98/100)
+- **Rent**: `$465.0/wk` (Unfurnished) · **Commute**: Train to Hawthorn (~32 mins)
+- **Agent Appraisal**: *"High-confidence match: Excellent 2BR WFH layout, split-system a/c & heating, and fast direct commute to Hawthorn."*
+- **Key Lifestyle Fits**:
+  - ✅ Entire 2-bedroom property provides dedicated separation for work and rest
+  - ✅ Equipped with split-system reverse-cycle heating and cooling for year-round Melbourne comfort
+  - ✅ Private internal/Euro laundry facilities
+- **Inspection Advice**:
+  - 📋 Inspect bedroom 2 dimensions to ensure comfortable desk/workstation fit alongside storage.
+- **Listing**: [View Property on Ray White](https://www.raywhite.com/vic/heathmont/3628400)
 
