@@ -1,10 +1,10 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-22)
+# Melbourne Rental & Lease Transfer Digest (2026-12-23)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `702` | **Strict Hawthorn Matches**: `171`
+- **Scanned Live Ads**: `723` | **Strict Hawthorn Matches**: `172`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
@@ -28,8 +28,8 @@
 | **88.0%** | $415.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~1060m to Richmond Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/924882923924222/) |
 | **88.0%** | $435.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~580m to Richmond Station (~7 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1456234606676789/) |
 | **88.0%** | $450.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~1060m to Hawthorn Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1073527582363822/) |
+| **88.0%** | $470.0/wk (Unfurn) | 2BHK | **Box Hill** (Train, ~15m) | ~570m to Box Hill Station (~7 min walk) | 2027-01-08 | [Open Property](https://www.barryplant.com.au/rental-properties/10-32-36-howard-street-box-hill-vic-3128-214593/) |
 | **88.0%** | $476.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~920m to Richmond Station (~12 min walk) | Dec 12, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1681566596982430/) |
-| **88.0%** | $550.0/wk (Furn) | 2BHK | **Docklands** (Train / Tram 70, 75, ~18m) | ~620m to Southern Cross Station (~8 min walk) | Dec 10, 2026 | [Open Property](https://flatmates.com.au/whole-property-melbourne-docklands-3008-P2063637) |
 
 ## 🤖 AI Evaluator Agent – Lifestyle & WFH Compatibility
 
