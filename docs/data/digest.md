@@ -1,10 +1,10 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-23)
+# Melbourne Rental & Lease Transfer Digest (2026-12-24)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `723` | **Strict Hawthorn Matches**: `172`
+- **Scanned Live Ads**: `726` | **Strict Hawthorn Matches**: `173`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
