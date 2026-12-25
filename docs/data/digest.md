@@ -1,15 +1,16 @@
-# Melbourne Rental & Lease Transfer Digest (2026-12-24)
+# Melbourne Rental & Lease Transfer Digest (2026-12-25)
 
 - **Requirement**: `Entire properties · 2+ bedrooms · No sharehouses`
 - **Decision Goal**: `Dec 3, 2026` (Current contract ends `Jan 10, 2027`)
 - **Move-In Window**: `Dec 5, 2026 – Jan 15, 2027`
 - **Budget Cap**: `≤ $560/wk` Unfurnished | `≤ $625/wk` Furnished
-- **Scanned Live Ads**: `726` | **Strict Hawthorn Matches**: `173`
+- **Scanned Live Ads**: `729` | **Strict Hawthorn Matches**: `176`
 
 ## Top Matching Entire Properties (Direct Train/Tram to Hawthorn)
 
 | Score | Rent | Type | Suburb & Direct Transit | Station Proximity | Move-In | Direct Link |
 | :---: | :---: | :---: | :--- | :--- | :---: | :---: |
+| **94.0%** | $465.0/wk (Unfurn) | 2BHK | **Burwood** (Train / Tram 75, ~15m) | ~640m to Burwood Station (~8 min walk) | Jan 15, 2027 | [Open Property](https://flatmates.com.au/whole-property-melbourne-burwood-3125-P1315513) |
 | **92.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~770m to Richmond Station (~10 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1672632684569530/) |
 | **92.0%** | $580.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~230m to Hawthorn / Glenferrie Station (~3 min walk) | Dec 15, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1793893038320622/) |
 | **91.0%** | $550.0/wk (Furn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~860m to Richmond Station (~11 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/958935150377129/) |
@@ -28,7 +29,6 @@
 | **88.0%** | $415.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~1060m to Richmond Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/924882923924222/) |
 | **88.0%** | $435.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~580m to Richmond Station (~7 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1456234606676789/) |
 | **88.0%** | $450.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Hawthorn** (Train / Tram 70, 75, 16, ~2m) | ~1060m to Hawthorn Station (~13 min walk) | Dec 2026 | [Open Property](https://www.facebook.com/marketplace/item/1073527582363822/) |
-| **88.0%** | $470.0/wk (Unfurn) | 2BHK | **Box Hill** (Train, ~15m) | ~570m to Box Hill Station (~7 min walk) | 2027-01-08 | [Open Property](https://www.barryplant.com.au/rental-properties/10-32-36-howard-street-box-hill-vic-3128-214593/) |
 | **88.0%** | $476.0/wk (Unfurn) | 2BHK 🔄 Lease Transfer | **Richmond** (Train / Tram 70, 75, ~4m) | ~920m to Richmond Station (~12 min walk) | Dec 12, 2026 | [Open Property](https://www.facebook.com/marketplace/item/1681566596982430/) |
 
 ## 🤖 AI Evaluator Agent – Lifestyle & WFH Compatibility
@@ -46,10 +46,10 @@
 | **🎯 Top AI Match** | **98/100** | $560.0/wk | **Mitcham** | Exceptional (Study/Office Highlighted) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345821733) |
 | **🎯 Top AI Match** | **98/100** | $560.0/wk | **Box Hill North** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.barryplant.com.au/rental-properties/5-502-elgar-road-box-hill-north-vic-3129-213621/) |
 | **🎯 Top AI Match** | **98/100** | $500.0/wk | **Croydon** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.barryplant.com.au/rental-properties/20-jarvis-avenue-croydon-vic-3136-213150/) |
+| **🎯 Top AI Match** | **98/100** | $550.0/wk | **Boronia** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.raywhite.com/vic/boronia/3633716) |
 | **🎯 Top AI Match** | **97/100** | $515.0/wk | **Balwyn** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Quiet / Low Traffic | [Open Listing](https://flatmates.com.au/whole-property-melbourne-balwyn-3103-P2059835) |
 | **🎯 Top AI Match** | **97/100** | $550.0/wk | **Kew** | High (Spacious Layout for Desk/WFH) | Split-System A/C & Heating; Moderate Residential | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345743112) |
 | **🎯 Top AI Match** | **97/100** | $500.0/wk | **Forest Hill** | High (Spacious Layout for Desk/WFH) | Standard / Unspecified; Quiet / Low Traffic | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345803285) |
-| **🎯 Top AI Match** | **97/100** | $540.0/wk | **Ringwood** | Good (2BR for Dedicated Study) | Split-System A/C & Heating; Quiet / Low Traffic | [Open Listing](https://www.gumtree.com.au/web/listing/property-for-rent/1345817348) |
 
 ### 🎯 Top AI Advisor Property Deep-Dives
 
